@@ -1,0 +1,19 @@
+
+a = [10, 20, 30]
+print("Original List:", a)
+
+# Add using insert
+a.insert(1, 15)
+print("After Add:", a)
+
+# Append
+a.append(40)
+print("After Append:", a)
+
+# Extend
+a.extend([50, 60])
+print("After Extend:", a)
+
+# Delete
+del a[2]
+print("After Delete:", a)
